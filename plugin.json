@@ -1,0 +1,17 @@
+{
+  "name": "web-error-boundary-resilience",
+  "displayName": "Graceful UI Error Boundaries, Skeletons, and Optimistic Rollbacks (Thiết kế Error Boundaries, Loading Skeletons và Optimistic Rollbacks)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-error-boundary-resilience",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Graceful UI Error Boundaries, Skeletons, and Optimistic Rollbacks | Thiết kế Error Boundaries, Loading Skeletons và Optimistic Rollbacks - Xây dựng giao diện frontend chịu lỗi tốt bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-error-boundary-resilience (Thiết kế Error Boundaries, Loading Skeletons và Optimistic Rollbacks) to my current task",
+    "Validate inputs and checklist for web-error-boundary-resilience"
+  ]
+}
